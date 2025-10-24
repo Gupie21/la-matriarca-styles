@@ -1,0 +1,26 @@
+/*Body*/
+html,
+body {
+  overflow-x: hidden;
+}
+/*Product container*/
+.GVYGm5 {
+  width: auto !important;
+}
+/*Product navigation*/
+.w8fLn0 {
+  display: none;
+}
+/*Product filter*/
+.ImYHzd {
+  padding-top: 7rem;
+}
+.ImYHzd > .ayCQkw {
+  border-color: rgba(var(--gallery_borderColor, var(--wix-color-5)));
+  border-style: solid;
+  border-width: calc(var(--gallery_borderWidth, 0) * 1px);
+}
+/*Product extra badge*/
+.C1nqQN {
+  display: none;
+}
